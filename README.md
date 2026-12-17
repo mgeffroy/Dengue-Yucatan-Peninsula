@@ -1,2 +1,2 @@
 # Dengue-Yucatan-Peninsula
-Code to clean Dengue data from the Mexican Health ministry. 
+Machine learning model to predict dengue in the Yucatán Peninsula 
